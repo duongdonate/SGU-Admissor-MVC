@@ -1,0 +1,89 @@
+# Build and compilation output
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+[Oo]bj/
+[Bb]in/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+.nuget/packages/
+
+# Visual Studio files
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.sln.docstates
+*.sln.user
+.idea/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Rider IDE
+.idea/
+*.sln.iml
+
+# User-specific files
+*.suo
+*.user
+*.rsuser
+*.userosscache
+*.userprefs
+
+# Local App Settings
+appsettings.Local.json
+appsettings.*.local.json
+
+# Rider
+.idea/
+*.sln.iml
+
+# Runtime configuration
+*.runtimeconfig.json
+*.runtimeconfig.dev.json
+
+# Static web assets
+staticwebassets.runtime.json
+
+# Test Results
+TestResults/
+*.trx
+*.coverage
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.tmp.*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Node modules (if using npm)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache
+.cache/
